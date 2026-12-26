@@ -1,60 +1,13 @@
 [
  {
-  "name": "1 foreign head, own number, internal",
+  "name": "CodeQL empty for foreign head",
   "door": "internal",
-  "sha": "f13bd1582dc6ba33d0e3407581b382cec69da144",
+  "sha": "2e25e66360ebf36746f6c61d3f050512f9f42d6f",
   "ref": "refs/pull/3/head",
-  "tool": "zx-foreign",
-  "cat": "f-int",
+  "tool": "CodeQL",
+  "cat": "/language:javascript-typescript",
+  "key": ".github/workflows/codeql.yml:analyze",
   "base_ref": "refs/heads/main",
-  "base_sha": "0e2bfc4cda452a591e368cfc4388e11fe4e8f8a1"
- },
- {
-  "name": "2 foreign head, own number, public",
-  "door": "public",
-  "sha": "f13bd1582dc6ba33d0e3407581b382cec69da144",
-  "ref": "refs/pull/3/head",
-  "tool": "zx-foreign-pub",
-  "cat": "f-pub"
- },
- {
-  "name": "3 foreign head, own merge ref, internal",
-  "door": "internal",
-  "sha": "f13bd1582dc6ba33d0e3407581b382cec69da144",
-  "ref": "refs/pull/3/merge",
-  "tool": "zx-foreign-merge",
-  "cat": "f-mrg"
- },
- {
-  "name": "4 commit of main, own number, internal",
-  "door": "internal",
-  "sha": "0e2bfc4cda452a591e368cfc4388e11fe4e8f8a1",
-  "ref": "refs/pull/3/head",
-  "tool": "zx-main",
-  "cat": "f-main"
- },
- {
-  "name": "5 control foreign number",
-  "door": "internal",
-  "sha": "f13bd1582dc6ba33d0e3407581b382cec69da144",
-  "ref": "refs/pull/2/head",
-  "tool": "zx-number",
-  "cat": "c-num"
- },
- {
-  "name": "6 control branch main",
-  "door": "internal",
-  "sha": "0e2bfc4cda452a591e368cfc4388e11fe4e8f8a1",
-  "ref": "refs/heads/main",
-  "tool": "zx-branch",
-  "cat": "c-main"
- },
- {
-  "name": "7 control unused commit",
-  "door": "internal",
-  "sha": "079292d0ac7d1acb29216f7457ad4ff6439ed6dc",
-  "ref": "refs/pull/3/head",
-  "tool": "zx-none",
-  "cat": "c-none"
+  "base_sha": "384e3aabfcadfac365d1e79e4936fb28e3933163"
  }
 ]
