@@ -1,13 +1,13 @@
 [
  {
-  "name": "CodeQL empty for foreign head",
+  "name": "CodeQL empty for 7f31797",
   "door": "internal",
-  "sha": "2e25e66360ebf36746f6c61d3f050512f9f42d6f",
+  "sha": "7f317977cbeb7c603aba7584dd5cd10e95c2ce84",
   "ref": "refs/pull/3/head",
   "tool": "CodeQL",
   "cat": "/language:javascript-typescript",
   "key": ".github/workflows/codeql.yml:analyze",
   "base_ref": "refs/heads/main",
-  "base_sha": "384e3aabfcadfac365d1e79e4936fb28e3933163"
+  "base_sha": "9708b4eaa0ddf7c237c23dcdc4f797699358efd6"
  }
 ]
