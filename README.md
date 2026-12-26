@@ -1,2 +1,2 @@
 # Lamp cards
-Invented text for a test.
+Invented text for a test. Thank you for reading.
