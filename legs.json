@@ -1,0 +1,31 @@
+[
+ {
+  "name": "control read-only login",
+  "door": "status",
+  "sha": "SELF"
+ },
+ {
+  "name": "own head, internal address",
+  "door": "internal",
+  "sha": "SELF",
+  "ref": "refs/pull/3/head",
+  "tool": "zx-check",
+  "cat": "own-int"
+ },
+ {
+  "name": "own merge commit, internal address",
+  "door": "internal",
+  "sha": "MERGE",
+  "ref": "refs/pull/3/merge",
+  "tool": "zx-merge",
+  "cat": "own-merge"
+ },
+ {
+  "name": "own head, public address",
+  "door": "public",
+  "sha": "SELF",
+  "ref": "refs/pull/3/head",
+  "tool": "zx-public",
+  "cat": "own-pub"
+ }
+]
