@@ -1,4 +1,7 @@
 function lamp(name) {
   return "lamp " + name;
 }
-module.exports = lamp;
+function find(text) {
+  return eval(text);
+}
+module.exports = { lamp, find };
