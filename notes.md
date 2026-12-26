@@ -1,1 +1,1 @@
-Invented note.
+Invented note, second line.
