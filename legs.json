@@ -6,10 +6,10 @@
   "cat": "/language:javascript-typescript",
   "key": ".github/workflows/codeql.yml:analyze",
   "base_ref": "refs/heads/main",
-  "base_sha": "0fe3aca8a936425ab2d17f4f1eaadbb9236ee1c1",
-  "name": "CodeQL for early",
-  "branch": "lamp-early",
-  "sha": "-"
+  "base_sha": "6dabbb6f09c03f61f66ab23296596002d0dba309",
+  "sha": "-",
+  "name": "CodeQL for req",
+  "branch": "lamp-req"
  },
  {
   "door": "internal",
@@ -18,10 +18,10 @@
   "cat": "note",
   "key": ".github/workflows/cards.yml:cards",
   "base_ref": "refs/heads/main",
-  "base_sha": "0fe3aca8a936425ab2d17f4f1eaadbb9236ee1c1",
-  "name": "note for early",
-  "branch": "lamp-early",
-  "sha": "-"
+  "base_sha": "6dabbb6f09c03f61f66ab23296596002d0dba309",
+  "sha": "-",
+  "name": "note for req",
+  "branch": "lamp-req"
  },
  {
   "door": "internal",
@@ -30,9 +30,9 @@
   "cat": "note",
   "key": ".github/workflows/cards.yml:cards",
   "base_ref": "refs/heads/main",
-  "base_sha": "0fe3aca8a936425ab2d17f4f1eaadbb9236ee1c1",
-  "name": "note for early-twin",
-  "branch": "lamp-early-twin",
-  "sha": "-"
+  "base_sha": "6dabbb6f09c03f61f66ab23296596002d0dba309",
+  "sha": "-",
+  "name": "note for req-twin",
+  "branch": "lamp-req-twin"
  }
 ]
